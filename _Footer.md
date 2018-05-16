@@ -1,1 +1,1 @@
-Made with ❤️ by Eduard Tkachuk
+Made with ❤️ by [Eduard Tkachuk](https://github.com/edtk)
