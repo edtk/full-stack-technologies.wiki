@@ -15,7 +15,7 @@
 - [jQuery (в разработке)]()
 
 ## Языки программирования:
-
+  - [Markdown](https://github.com/edtk/full-stack-technologies/tree/master/Markdown)
   - [HTML / HTML5 (в разработке) ](HTML)
   - [CSS / CSS3 (в разработке)]()
   - [JavaScript (в разработке)]()
@@ -34,5 +34,5 @@
 
 ## Прочее:
 
- - [Markdown](https://github.com/edtk/full-stack-technologies/tree/master/Markdown)
+
  - [Docker (в разработке)]()
