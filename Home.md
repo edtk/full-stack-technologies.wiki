@@ -1,36 +1,9 @@
 Здесь я делюсь  с Вами собственными методичками по технологиям которые изучил и использую в работе.
 Руководства и наработки для разработчиков
-> Если у Вас возникнут вопросы и понадобиться помощь можете написать мне по ссылкам ниже.
+> Если у Вас возникнут вопросы и понадобиться помощь можете написать мне на почту eduard.tkachuk.dev@gmail.com или по ссылкам ниже.
 >
 > - [Вконтакте](https://vk.com/eduardtkachuk) 
 > - [Facebook](https://www.facebook.com/edtkch) 
 
-## Фреймворки и библиотеки:
-
-- [Laravel (в разработке)](https://github.com/edtk/full-stack-technologies/tree/master/Laravel)
-- [Vue (в разработке)]()
-- [Bootstrap (в разработке)]()
-- [jQuery (в разработке)]()
-
 ## Языки программирования:
-  - [Markdown](https://github.com/edtk/full-stack-technologies/wiki/Markdown)
-  - [HTML / HTML5 (в разработке) ](HTML)
-  - [CSS / CSS3 (в разработке)]()
-  - [JavaScript (в разработке)]()
-  - [PHP (в разработке)]()
-  - [SQL (в разработке)]()
-
-## Система контроля версий
-- [Git (в разработке)]()
-
-## Препроцессоры
-- [Sass (в разработке)]()
-
-## CMS's:
-
-  - [WordPress (в разработке)]()
-
-## Прочее:
-
-
- - [Docker (в разработке)]()
+  - [Markdown](/edtk/full-stack-technologies/wiki/Markdown)
