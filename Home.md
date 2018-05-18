@@ -9,3 +9,6 @@
 
 ## Языки программирования:
   - [Markdown](/edtk/full-stack-technologies/wiki/Markdown)
+
+## Прочее:
+  - [Программное обеспечение](/edtk/full-stack-technologies/wiki/Программное-обеспечение)
